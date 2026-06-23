@@ -1,0 +1,8 @@
+fastapi==0.110.0
+uvicorn==0.28.0
+faster-whisper==1.0.1
+llama-cpp-python==0.2.56
+numpy==1.26.4
+websockets==12.0
+# av must match faster-whisper's requirement (av==11.*)
+av==11.0.0

@@ -1,0 +1,15 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+      - WHISPER_MODEL_PATH=models/whisper-tiny-ct2
+      - WHISPER_DEVICE=cpu
+      - WHISPER_COMPUTE_TYPE=int8
+      - LLM_MODEL_PATH=models/gemma-2b-it-q4.gguf
+      - LLM_N_THREADS=2
+    volumes:
+      # Mount local models so the container can use them without rebuilding.
+      - ./backend/models:/app/models:ro

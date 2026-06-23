@@ -1,0 +1,15 @@
+# Do not copy local virtual environments or build artifacts into the image.
+venv/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Model files are large and should be mounted / downloaded separately,
+# or baked into the image only intentionally.
+models/*
+!models/.gitkeep
+
+# Local logs
+*.log
